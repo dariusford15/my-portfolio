@@ -1,0 +1,19 @@
+.card {
+  min-width: 300px;
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.card-content {
+  padding: 16px;
+
+}
+
+.card-content h3 {
+  margin-top: 0;
+  text-align: center;
+  font-weight: bold;
+  font-size: 20px;
+}

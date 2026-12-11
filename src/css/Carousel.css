@@ -1,0 +1,32 @@
+
+.carousel-container {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+}
+
+.carousel-window {
+  overflow: hidden;
+  width: 100%;
+}
+
+.carousel-track {
+  display: flex;
+  gap: 20px;
+  transition: transform 0.4s ease-in-out;
+}
+
+.carousel-container button {
+  cursor: pointer;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 50%;
+  background: #222;
+  color: white;
+}
+
+.carousel-container button:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}

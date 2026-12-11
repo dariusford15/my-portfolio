@@ -17,6 +17,7 @@ function Contact(){
 
         setState({
             ...state,
+            //using a variable as a key inside of an object
             [name]: newValue
         })
     }
